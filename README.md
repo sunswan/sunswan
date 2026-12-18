@@ -32,33 +32,37 @@ BEM · responsive & mobile-first design · cross-browser compatibility
 <img src="sec-projects.png" alt="Selected projects" width="100%">
 
 <p align="center">
-<a href="https://github.com/sunswan/bioselect.pl"><img src="card-bioselect.png" alt="bioselect.pl: multi-page website for Bioselect Polska. HTML, CSS, JS, Bootstrap" width="100%"></a><br>
-<a href="https://github.com/sunswan/MisuPresentation"><img src="card-misu.png" alt="MisuPresentation: one-page presentation website for MISU. HTML, CSS, JS, Bootstrap" width="100%"></a><br>
-<a href="https://github.com/sunswan/Event-Agency"><img src="card-event.png" alt="Event-Agency: one-page website for an event agency. HTML, SCSS, JS, jQuery" width="100%"></a>
+<a href="https://github.com/sunswan/bioselect.pl"><img src="card-bioselect.png" alt="bioselect.pl: multi-page website for Bioselect Polska. HTML, CSS, JS, Bootstrap" width="49%"></a>
+<a href="https://github.com/sunswan/MisuPresentation"><img src="card-misu.png" alt="MisuPresentation: one-page presentation website for MISU. HTML, CSS, JS, Bootstrap" width="49%"></a><br>
+<a href="https://github.com/sunswan/agency"><img src="card-agency.png" alt="agency: multi-page agency website. HTML, SCSS, JS, jQuery" width="49%"></a>
+<a href="https://sunswan.github.io/monticello/"><img src="card-monticello.png" alt="monticello: one-page website. HTML, SCSS, jQuery, Slick. Live site" width="49%"></a>
 </p>
 
 <img src="sec-exp.png" alt="Experience" width="100%">
 
-**WordPress Web Portal Developer** — MEDIMOST Sp. z o.o., Lublin · *May 2024 – present*<br>
+**WordPress Web Portal Developer** — MEDIMOST Sp. z o.o., Lublin<br>
+![May 2024 – present](https://img.shields.io/badge/May_2024_%E2%80%93_present-7c3aed?style=flat-square)<br>
 Development and support of a WordPress web portal: content, templates and adjustments according to client needs.
 
-**WordPress Developer** — Foundation for the Development of Central and Eastern Europe, Lublin · *Dec 2022 – Apr 2024*<br>
+**WordPress Developer** — Foundation for the Development of Central and Eastern Europe, Lublin<br>
+![Dec 2022 – Apr 2024](https://img.shields.io/badge/Dec_2022_%E2%80%93_Apr_2024-7c3aed?style=flat-square)<br>
 Built and maintained client websites in HTML/CSS/JS and WordPress, from scratch: structure, content, ongoing support.
 
-**Frontend Web Developer** — MISU, Lublin / Rivne · *Jan 2021 – Aug 2023*<br>
+**Frontend Web Developer** — MISU, Lublin / Rivne<br>
+![Jan 2021 – Aug 2023](https://img.shields.io/badge/Jan_2021_%E2%80%93_Aug_2023-7c3aed?style=flat-square)<br>
 Cross-browser websites in HTML, CSS and JS; close work with in-house designers on modern UI; design mockups; ideas for digital campaigns.
 
 <img src="sec-edu.png" alt="Education" width="100%">
 
-- **Python** — Beetroot Academy *(in progress)*
-- **Front-End Development** — Beetroot Academy, 2020
+- **Python** — Beetroot Academy ![in progress](https://img.shields.io/badge/in_progress-0d9488?style=flat-square)
+- **Front-End Development** — Beetroot Academy ![2020](https://img.shields.io/badge/2020-7c3aed?style=flat-square)
 - **Economic Cybernetics, Specialist degree** — Rivne State University of the Humanities
 
 <img src="sec-courses.png" alt="Courses and certificates" width="100%">
 
-- **AI Essentials** — Google, Coursera *(in progress)*
-- **Start w GIRLdev** — Teatrikon Foundation, Poland · *Dec 2024*. Game design programme: 80 h of training and 7 h of individual consultations (Unity, game mechanics, scenarios, gamification)
-- **Discovery Program** — Women Go Tech · *Jun 2023*
+- **AI Essentials** — Google, Coursera ![in progress](https://img.shields.io/badge/in_progress-0d9488?style=flat-square)
+- **Start w GIRLdev** — Teatrikon Foundation, Poland ![Dec 2024](https://img.shields.io/badge/Dec_2024-7c3aed?style=flat-square)<br>Game design programme: 80 h of training and 7 h of individual consultations (Unity, game mechanics, scenarios, gamification)
+- **Discovery Program** — Women Go Tech ![Jun 2023](https://img.shields.io/badge/Jun_2023-7c3aed?style=flat-square)
 - The Ultimate React Course 2023 · WordPress & PHP · Landing layout & WordPress theme · Complete JavaScript course
 
 <img src="sec-lang.png" alt="Languages" width="100%">
