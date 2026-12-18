@@ -32,10 +32,10 @@ BEM · responsive & mobile-first design · cross-browser compatibility
 <img src="sec-projects.png" alt="Selected projects" width="100%">
 
 <p align="center">
-<a href="https://github.com/sunswan/bioselect.pl"><img src="card-bioselect.png" alt="bioselect.pl: multi-page website for Bioselect Polska. HTML, CSS, JS, Bootstrap" width="49%"></a>
-<a href="https://github.com/sunswan/MisuPresentation"><img src="card-misu.png" alt="MisuPresentation: one-page presentation website for MISU. HTML, CSS, JS, Bootstrap" width="49%"></a><br>
-<a href="https://github.com/sunswan/agency"><img src="card-agency.png" alt="agency: multi-page agency website. HTML, SCSS, JS, jQuery" width="49%"></a>
-<a href="https://sunswan.github.io/monticello/"><img src="card-monticello.png" alt="monticello: one-page website. HTML, SCSS, jQuery, Slick. Live site" width="49%"></a>
+<a href="https://github.com/sunswan/bioselect.pl"><img src="p-bioselect.png" alt="bioselect.pl: multi-page website for Bioselect Polska. HTML, CSS, JS, Bootstrap" width="49%"></a>
+<a href="https://github.com/sunswan/MisuPresentation"><img src="p-misu.png" alt="MisuPresentation: one-page presentation website for MISU. HTML, CSS, JS, Bootstrap" width="49%"></a><br>
+<a href="https://github.com/sunswan/agency"><img src="p-agency.png" alt="agency: multi-page agency website. HTML, SCSS, JS, jQuery" width="49%"></a>
+<a href="https://sunswan.github.io/monticello/"><img src="p-monticello.png" alt="monticello: one-page website. HTML, SCSS, jQuery, Slick. Live site" width="49%"></a>
 </p>
 
 <img src="sec-exp.png" alt="Experience" width="100%">
