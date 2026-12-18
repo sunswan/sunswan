@@ -1,7 +1,5 @@
-<h1 align="center">Hi, I'm Lena 👋</h1>
 <p align="center">
-  <b>Junior Frontend & WordPress Developer</b><br>
-  Lublin, Poland · Ukraine
+  <img src="banner-lena.png" alt="Lena Levenets, Frontend & WordPress Developer" width="100%">
 </p>
 
 <p align="center">
